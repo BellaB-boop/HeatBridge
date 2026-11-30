@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#17100D" />
+  <meta name="theme-color" content="#FFFFFF" />
   <title>HeatBridge Infrastructure | Turning Data Center Heat into Contracted Revenue</title>
   <meta name="description" content="HeatBridge Infrastructure finances, owns and operates the connections that turn data center heat into contracted heating revenue. First project: Greater Boston." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -11,15 +11,15 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #17100D;
-      --card: #241914;
-      --card-2: #2A1A14;
-      --cream: #FFF4EA;
-      --orange: #FF8A4C;
-      --amber: #FFB347;
+      --bg: #FFFFFF;
+      --card: #FFF6EE;
+      --card-2: #FFEFE2;
+      --cream: #2A140A;
+      --orange: #E8692E;
+      --amber: #C2541F;
       --peach: #FFC98A;
-      --muted: #E8D8CB;
-      --faint: #AD9482;
+      --muted: #4A3A32;
+      --faint: #8A7262;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
@@ -34,7 +34,7 @@
     .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
 
     /* Nav */
-    nav { position: sticky; top: 0; background: rgba(23, 16, 13, 0.92); backdrop-filter: blur(6px); border-bottom: 1px solid #2f211a; z-index: 10; }
+    nav { position: sticky; top: 0; background: rgba(255, 255, 255, 0.92); backdrop-filter: blur(6px); border-bottom: 1px solid #F0E0D2; z-index: 10; }
     nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
     .logo { font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 20px; color: var(--cream); text-decoration: none; }
     .logo span { color: var(--orange); }
@@ -48,8 +48,8 @@
     .hero h1 { font-size: clamp(40px, 6vw, 64px); line-height: 1.1; margin-bottom: 20px; }
     .hero p.lead { font-size: 20px; max-width: 640px; margin-bottom: 32px; }
     .hero p.lead strong { color: var(--orange); }
-    .btn { display: inline-block; background: var(--orange); color: #2A140A; font-weight: 700; padding: 14px 26px; border-radius: 999px; text-decoration: none; }
-    .btn:hover { background: var(--amber); }
+    .btn { display: inline-block; background: #FF8A4C; color: #2A140A; font-weight: 700; padding: 14px 26px; border-radius: 999px; text-decoration: none; }
+    .btn:hover { background: #FFB347; }
 
     /* Sections */
     section { padding: 72px 0; }
@@ -59,17 +59,17 @@
     .grid-3 { grid-template-columns: repeat(3, 1fr); }
     .grid-4 { grid-template-columns: repeat(4, 1fr); }
     .grid-2 { grid-template-columns: repeat(2, 1fr); }
-    .card { background: var(--card); border: 1px solid #33241c; border-radius: 16px; padding: 24px; }
+    .card { background: var(--card); border: 1px solid #F0E0D2; border-radius: 16px; padding: 24px; }
     .card h3 { color: var(--amber); font-size: 18px; margin-bottom: 8px; }
     .stat { color: var(--amber); font-size: 44px; font-weight: 700; line-height: 1.1; margin-bottom: 8px; }
     .label { color: var(--orange); font-weight: 700; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 10px; }
     .step-num { font-family: "Space Grotesk", sans-serif; color: var(--amber); font-size: 22px; font-weight: 700; margin-bottom: 8px; }
-    .alt { background: #1c1410; }
+    .alt { background: #FFF8F2; }
 
     /* Revenue bar */
     .bar { display: flex; height: 44px; border-radius: 10px; overflow: hidden; margin: 18px 0 14px; font-size: 13px; color: #2A140A; font-weight: 700; }
     .bar div { display: flex; align-items: center; padding: 0 12px; }
-    .bar .cap { background: var(--orange); width: 20%; }
+    .bar .cap { background: #FF8A4C; width: 20%; }
     .bar .use { background: var(--peach); width: 80%; }
 
     /* Team */
@@ -78,7 +78,7 @@
     .role { color: var(--orange); font-size: 13px; font-weight: 700; margin-bottom: 6px; }
     .team .card p { font-size: 14px; }
 
-    footer { border-top: 1px solid #2f211a; padding: 32px 0 48px; font-size: 13px; color: var(--faint); }
+    footer { border-top: 1px solid #F0E0D2; padding: 32px 0 48px; font-size: 13px; color: var(--faint); }
     footer strong { color: var(--muted); }
 
     @media (max-width: 860px) {
