@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#FFFFFF" />
   <title>HeatBridge Infrastructure | Turning Data Center Heat into Contracted Revenue</title>
-  <meta name="description" content="HeatBridge Infrastructure finances, owns and operates the connections that turn data center heat into contracted heating revenue. First project: Greater Boston." />
+  <meta name="description" content="HeatBridge Infrastructure finances, owns and operates the connections that turn data center heat into contracted heating revenue. First project: the Westin Boston Seaport District in Greater Boston." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
@@ -78,6 +78,20 @@
     .role { color: var(--orange); font-size: 13px; font-weight: 700; margin-bottom: 6px; }
     .team .card p { font-size: 14px; }
 
+
+    /* Lists and tables */
+    ul.ticks { list-style: none; margin-top: 8px; }
+    ul.ticks li { padding-left: 22px; position: relative; margin-bottom: 8px; font-size: 15px; }
+    ul.ticks li::before { content: ""; position: absolute; left: 0; top: 9px; width: 9px; height: 9px; border-radius: 50%; background: var(--orange); }
+    .note { font-size: 13px; color: var(--faint); margin-top: 16px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 28px; background: #fff; border: 1px solid #F0E0D2; border-radius: 12px; overflow: hidden; font-size: 15px; }
+    th { text-align: left; background: #FFEFE2; color: var(--cream); padding: 12px 14px; font-weight: 700; }
+    td { padding: 12px 14px; border-top: 1px solid #F0E0D2; }
+    .compare { display: flex; gap: 16px; align-items: flex-end; margin: 12px 0 8px; }
+    .compare div { flex: 1; }
+    .tag { display: inline-block; background: #FFEFE2; color: var(--amber); font-weight: 700; font-size: 13px; padding: 6px 12px; border-radius: 999px; margin-top: 20px; }
+    @media (max-width: 860px) { table { font-size: 13px; } }
+
     footer { border-top: 1px solid #F0E0D2; padding: 32px 0 48px; font-size: 13px; color: var(--faint); }
     footer strong { color: var(--muted); }
 
@@ -88,14 +102,15 @@
   </style>
 </head>
 <body>
-
   <nav>
     <div class="wrap">
       <a class="logo" href="#top">Heat<span>Bridge</span></a>
       <ul>
         <li><a href="#problem">Problem</a></li>
         <li><a href="#how">How it works</a></li>
+        <li><a href="#market">Market</a></li>
         <li><a href="#model">Business model</a></li>
+        <li><a href="#impact">Impact</a></li>
         <li><a href="#team">Team</a></li>
         <li><a href="#invest">Invest</a></li>
       </ul>
@@ -106,21 +121,21 @@
     <div class="wrap">
       <p class="eyebrow">Energy infrastructure company · Greater Boston</p>
       <h1>HeatBridge Infrastructure</h1>
-      <p class="lead">Turning <strong>data center heat</strong> into contracted revenue. We finance, own and operate the connection between data centers and nearby buildings that pay for heat.</p>
+      <p class="lead">Turning <strong>data center heat</strong> into contracted revenue. We finance, build and operate the connection between a data center and a nearby hotel. Our first project: the Westin Boston Seaport District.</p>
       <a class="btn" href="#invest">See the investment</a>
 
       <div class="grid grid-3" style="margin-top: 56px;">
         <div class="card">
           <h3>Contracted Revenue</h3>
-          <p>A capacity fee plus metered heat under a 15-year agreement.</p>
+          <p>A fixed capacity fee plus metered heat under a 15-year agreement.</p>
         </div>
         <div class="card">
           <h3>Proven Concept</h3>
-          <p>Tallaght, Ireland has used data center heat since April 2023.</p>
+          <p>Tallaght, Ireland has heated buildings with data center heat since April 2023.</p>
         </div>
         <div class="card">
           <h3>Staged Capital</h3>
-          <p>Construction money only after contracts are signed.</p>
+          <p>Development money now. Construction money only after contracts and a fixed price.</p>
         </div>
       </div>
     </div>
@@ -130,17 +145,22 @@
     <div class="wrap">
       <p class="label">The problem</p>
       <h2>Data centers throw their heat away</h2>
-      <p class="intro">Data centers use a growing share of US electricity, and much of that energy leaves the building as waste heat. Heat reuse is still rare in the US because nobody links data centers to the buildings that need heat.</p>
-      <div class="grid grid-2">
+      <p class="intro">A data center has to remove heat from its servers around the clock, and most of it is released outdoors. Nearby hotels burn gas to heat water every day. Nobody connects the two, because of high upfront cost and no link between heat and buyers.</p>
+      <div class="grid grid-3">
         <div class="card">
           <div class="stat">4.4%</div>
           <p>of US electricity went to data centers in 2023, up from 1.9% in 2018.</p>
         </div>
         <div class="card">
           <div class="stat">~40%</div>
-          <p>of their energy goes to cooling: heat that is mostly thrown away.</p>
+          <p>of a data center's energy goes to cooling, and that heat is released outdoors.</p>
+        </div>
+        <div class="card">
+          <div class="stat">+56%</div>
+          <p>rise in Massachusetts commercial gas prices, from $11.20 to $17.50 per thousand cubic feet, 2020 to 2025.</p>
         </div>
       </div>
+      <p class="note">Sources: Environmental and Energy Study Institute (2026); U.S. Energy Information Administration.</p>
     </div>
   </section>
 
@@ -148,28 +168,92 @@
     <div class="wrap">
       <p class="label">Our solution: heat-as-a-service</p>
       <h2>How it works</h2>
-      <p class="intro">HeatBridge pays for, builds and runs everything between the data center and the hotel. Neither business has to become a heat utility.</p>
+      <p class="intro">We own the connection. A heat exchanger, a heat pump and an insulated pipe deliver recovered heat to the hotel, and neither the data center nor the hotel pays anything upfront.</p>
       <div class="grid grid-3">
         <div class="card">
           <div class="step-num">01</div>
-          <h3>Collect the heat</h3>
-          <p>We capture heat from the data center's cooling system before it is released outdoors.</p>
+          <h3>Collect</h3>
+          <p>A heat exchanger on the data center's warm-water pipe (85 to 100°F) pulls heat through thin metal plates. The waters never touch.</p>
         </div>
         <div class="card">
           <div class="step-num">02</div>
-          <h3>Raise and move it</h3>
-          <p>An electric heat pump raises the temperature, and insulated pipes carry the heat to a nearby hotel.</p>
+          <h3>Upgrade</h3>
+          <p>An electric heat pump raises the heat to about 150°F, hot enough for guest showers, which need 140°F or more.</p>
         </div>
         <div class="card">
           <div class="step-num">03</div>
-          <h3>Deliver and meter</h3>
-          <p>The hotel uses the heat for guest hot water, and a heat meter records exactly what it receives.</p>
+          <h3>Deliver</h3>
+          <p>Insulated pipes carry it to a second heat exchanger at the hotel. A heat meter records exactly what we bill.</p>
         </div>
+      </div>
+      <div class="card" style="margin-top: 20px;">
+        <h3>Only heat moves, never water</h3>
+        <ul class="ticks">
+          <li>Two sealed loops of our own treated water, used over and over.</li>
+          <li>The data center keeps its cooling, and the hotel keeps its boilers for backup.</li>
+          <li>The system follows the hotel's demand and slows down overnight.</li>
+          <li>Each 1 MWh of electricity delivers 3 MWh of heat: two thirds comes from the data center.</li>
+        </ul>
       </div>
     </div>
   </section>
 
-  <section id="model" class="alt">
+  <section id="market" class="alt">
+    <div class="wrap">
+      <p class="label">Market and customers</p>
+      <h2>Why we launch in Greater Boston</h2>
+      <p class="intro">Data centers sit close to hotels, heating keeps getting more expensive, and the state now expects data centers to deliver real benefits to their communities.</p>
+      <div class="grid grid-3">
+        <div class="card">
+          <div class="stat">43</div>
+          <p>data center facilities in the Boston market, with about 162 MW of capacity (Baxtel).</p>
+        </div>
+        <div class="card">
+          <div class="stat">0.8%</div>
+          <p>of the market's average waste heat captured by Project One. Heat is not the limit; finding the right pairs is.</p>
+        </div>
+        <div class="card">
+          <div class="stat">$5.78B</div>
+          <p>projected US data center waste heat recovery market by 2034, up from $1.02B in 2025 (HTF Market Intelligence).</p>
+        </div>
+      </div>
+      <p class="note">Policy: the June 2026 state framework expects data centers to deliver local benefits, and since September 2026, Executive Order 658 requires a community benefits agreement for data centers above 25 MW.</p>
+
+      <div class="grid grid-2" style="margin-top: 36px;">
+        <div class="card">
+          <p class="label">Data center · our heat supplier</p>
+          <h3>Why it says yes</h3>
+          <ul class="ticks">
+            <li>No upfront cost: we finance, own and maintain the equipment.</li>
+            <li>Its cooling towers have less heat to release, which can save energy and water.</li>
+            <li>No risk to its servers: its own cooling always stays on.</li>
+            <li>A visible community benefit.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <p class="label">Hotel · our heat buyer</p>
+          <h3>Why it signs</h3>
+          <ul class="ticks">
+            <li>Needs hot water every day, even in summer.</li>
+            <li>A heat price fixed for 15 years instead of volatile gas.</li>
+            <li>Full service, and it keeps its boilers for backup.</li>
+          </ul>
+        </div>
+      </div>
+
+      <table>
+        <thead><tr><th>Priority</th><th>Site</th><th>Data center (supplier)</th><th>Capture rate</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td>Westin Boston Seaport District</td><td>Nearby data center, being confirmed</td><td>0.8%</td></tr>
+          <tr><td>2</td><td>Somerville</td><td>CoreSite BO1</td><td>1.6% (cumulative)</td></tr>
+          <tr><td>3</td><td>Downtown Boston</td><td>DataBank BOS1</td><td>2.3% (cumulative)</td></tr>
+        </tbody>
+      </table>
+      <p class="note">Pairings are research leads, not signed agreements. Capture rate = data center heat captured ÷ about 97 MW of average Boston waste heat (162 MW × 60% utilization, our assumption).</p>
+    </div>
+  </section>
+
+  <section id="model">
     <div class="wrap">
       <p class="label">Business model</p>
       <h2>What the hotel pays us each year</h2>
@@ -180,34 +264,64 @@
             <div class="cap">$150K</div>
             <div class="use">$600K metered heat</div>
           </div>
-          <p><strong style="color: var(--cream);">Capacity fee:</strong> $150K a year, paid however much heat is used.<br />
-          <strong style="color: var(--cream);">Metered heat:</strong> 10,000 MWh × $60.<br />
-          <strong style="color: var(--cream);">Contract:</strong> 15-year heat purchase agreement.</p>
+          <p><strong style="color: var(--cream);">Capacity fee:</strong> $150K a year, owed whether or not heat is used (20% of revenue).<br />
+          <strong style="color: var(--cream);">Metered heat:</strong> 10,000 MWh × $60 (80% of revenue).<br />
+          <strong style="color: var(--cream);">Cooling service:</strong> a possible future stream, $0 in the base case.</p>
         </div>
         <div class="card">
-          <p class="label">Project One</p>
-          <div class="grid grid-2" style="gap: 16px;">
-            <div><div class="stat" style="font-size: 32px;">$1.7M</div><p>Cost: $900K loan, $800K equity</p></div>
-            <div><div class="stat" style="font-size: 32px;">13.3%</div><p>15-year equity IRR (pre-tax)</p></div>
-            <div><div class="stat" style="font-size: 32px;">1.82×</div><p>Loan coverage (DSCR)</p></div>
-            <div><div class="stat" style="font-size: 32px;">$233K</div><p>Yearly cash before debt</p></div>
+          <p class="label">Why the price makes sense</p>
+          <div class="compare">
+            <div><div class="stat" style="font-size: 36px;">$75</div><p>HeatBridge, per MWh, fixed for 15 years</p></div>
+            <div><div class="stat" style="font-size: 36px; color: var(--faint);">$72</div><p>Hotel's own gas boiler, per MWh, 2025</p></div>
           </div>
+          <p>About 4% more than gas today, but the hotel's cost of heat rose from about $46 to $72 per MWh in five years. We sell certainty and full service, not guaranteed savings.</p>
         </div>
       </div>
+
+      <div class="card" style="margin-top: 20px;">
+        <p class="label">Project One: the numbers</p>
+        <div class="grid grid-4" style="gap: 16px;">
+          <div><div class="stat" style="font-size: 32px;">$1.7M</div><p>Cost: $900K loan at 7%, $800K equity</p></div>
+          <div><div class="stat" style="font-size: 32px;">13.3%</div><p>15-year equity IRR, pre-tax, vs. a 10% required return</p></div>
+          <div><div class="stat" style="font-size: 32px;">1.82×</div><p>Loan coverage (DSCR); 1.56× even if power spikes, thanks to our price cap</p></div>
+          <div><div class="stat" style="font-size: 32px;">$233K</div><p>Yearly cash before debt; equity paid back in year 7 to 8</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="impact" class="alt">
+    <div class="wrap">
+      <p class="label">Impact</p>
+      <h2>Cleaner heat, measured</h2>
+      <div class="grid grid-3">
+        <div class="card">
+          <div class="stat">~1,360 t</div>
+          <p>of CO2 avoided per site each year, after subtracting our own electricity use (about 2,263 t before).</p>
+        </div>
+        <div class="card">
+          <h3>Less water lost</h3>
+          <p>Heat we take is heat the cooling towers don't have to evaporate water to release.</p>
+        </div>
+        <div class="card">
+          <h3>A template for the US</h3>
+          <p>A working, financeable model for turning data centers into community energy sources.</p>
+        </div>
+      </div>
+      <p class="note">We will meter heat, power and the hotel's gas use and report measured results only. Sources: HeatBridge calculations using EPA (2025) and ISO New England (2024).</p>
     </div>
   </section>
 
   <section id="team" class="team">
     <div class="wrap">
       <p class="label">Who we are</p>
-      <h2>The team</h2>
-      <p class="intro">Every site we pursue must pass six tests: usable heat supply, paying demand, affordable connection, reliable service, financeable contracts and adequate return.</p>
+      <h2>Executive team</h2>
       <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));">
-        <div class="card"><div class="avatar">D</div><h3>Dom</h3><p class="role">CEO</p><p>Site selection and capital allocation</p></div>
-        <div class="card"><div class="avatar">T</div><h3>Tanisha</h3><p class="role">CTO</p><p>Heat recovery system and reliability</p></div>
-        <div class="card"><div class="avatar">B</div><h3>Bella</h3><p class="role">CCO</p><p>Market, customers and pricing</p></div>
-        <div class="card"><div class="avatar">A</div><h3>Andrew</h3><p class="role">CFO</p><p>Financial model and returns</p></div>
-        <div class="card"><div class="avatar">A</div><h3>Addie</h3><p class="role">CRSO</p><p>Risk and sustainability</p></div>
+        <div class="card"><div class="avatar">DK</div><h3>Dominic Kaczor</h3><p class="role">CEO</p><p>Site selection, capital allocation and the decision to build</p></div>
+        <div class="card"><div class="avatar">TG</div><h3>Tanisha Gupta</h3><p class="role">CTO</p><p>Heat recovery system, asset ownership and reliability</p></div>
+        <div class="card"><div class="avatar">BB</div><h3>Bella Bourlon</h3><p class="role">CCO</p><p>Market, customers, competitors and pricing</p></div>
+        <div class="card"><div class="avatar">AM</div><h3>Andrew Murray</h3><p class="role">CFO</p><p>Financing, cash flow and loan coverage</p></div>
+        <div class="card"><div class="avatar">AB</div><h3>Addison Bilzor</h3><p class="role">CRSO</p><p>Risk, environmental impact and recommendation</p></div>
       </div>
     </div>
   </section>
@@ -216,17 +330,19 @@
     <div class="wrap">
       <p class="label">The ask</p>
       <h2>Two ways to invest</h2>
-      <p class="intro">Invest in stages. Development money now; construction only after contracts and a fixed price are in place.</p>
+      <p class="intro">Invest in stages. Development money now; construction only after heat access, a signed hotel, a priced pipe route and electricity price protection are in place.</p>
       <div class="grid grid-2">
         <div class="card">
           <p class="label">Option A · Buy into HeatBridge</p>
           <div class="stat">$400K for 20%</div>
-          <p>$1.6M pre-money valuation. Funds $100K of development at each site (Waltham and Somerville) and reserves $200K for our Project One equity. $100K buys 5% of the company.</p>
+          <p>$1.6M pre-money valuation. Funds $100K of development each at the Westin site and Somerville, and reserves $200K for our Project One equity. $100K buys 5% of the company.</p>
+          <p class="note">Main risk: development that never becomes a project.</p>
         </div>
         <div class="card">
           <p class="label">Option B · Buy into Project One</p>
           <div class="stat">$600K for 75%</div>
-          <p>Of project equity, at construction financing, only after contracts, site rights and budget are approved. $100K buys 12.5%, or about $13K a year in years 1 to 10, at a 13.3% pre-tax equity IRR.</p>
+          <p>Of project equity, at financial close, after contracts, price and loan terms can be reviewed. $100K buys 12.5%: about $13,149 a year in years 1 to 10, then $29,167, at a 13.3% pre-tax equity IRR.</p>
+          <p class="note">Main risk: one project, one buyer and electricity prices.</p>
         </div>
       </div>
     </div>
@@ -235,7 +351,7 @@
   <footer>
     <div class="wrap">
       <p><strong>HeatBridge Infrastructure</strong> · Turning data center heat into contracted revenue.</p>
-      <p>Dom (CEO) · Tanisha (CTO) · Bella (CCO) · Andrew (CFO) · Addie (CRSO) | FIN 399 Energy Finance</p>
+      <p>Dominic Kaczor (CEO) · Tanisha Gupta (CTO) · Bella Bourlon (CCO) · Andrew Murray (CFO) · Addison Bilzor (CRSO) | FIN 399 Energy Finance</p>
       <p>A class project. All financial terms are classroom assumptions, not signed terms or market quotes.</p>
     </div>
   </footer>
