@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HeatBridge Infrastructure | Turning Data Center Heat into Contracted Revenue</title>
+  <meta name="description" content="HeatBridge Infrastructure finances, owns and operates the connections that turn data center heat into contracted heating revenue. First project: Greater Boston." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #17100D;
+      --card: #241914;
+      --card-2: #2A1A14;
+      --cream: #FFF4EA;
+      --orange: #FF8A4C;
+      --amber: #FFB347;
+      --peach: #FFC98A;
+      --muted: #E8D8CB;
+      --faint: #AD9482;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--bg);
+      color: var(--muted);
+      font-family: "Inter", system-ui, sans-serif;
+      line-height: 1.6;
+    }
+    h1, h2, h3, .stat { font-family: "Space Grotesk", "Inter", sans-serif; color: var(--cream); }
+    a { color: inherit; }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+
+    /* Nav */
+    nav { position: sticky; top: 0; background: rgba(23, 16, 13, 0.92); backdrop-filter: blur(6px); border-bottom: 1px solid #2f211a; z-index: 10; }
+    nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+    .logo { font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 20px; color: var(--cream); text-decoration: none; }
+    .logo span { color: var(--orange); }
+    nav ul { list-style: none; display: flex; gap: 24px; }
+    nav ul a { text-decoration: none; font-size: 14px; color: var(--muted); }
+    nav ul a:hover { color: var(--amber); }
+
+    /* Hero */
+    .hero { padding: 96px 0 72px; background: radial-gradient(ellipse at 80% 20%, rgba(255, 138, 76, 0.18), transparent 60%); }
+    .eyebrow { color: var(--orange); font-weight: 700; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 16px; }
+    .hero h1 { font-size: clamp(40px, 6vw, 64px); line-height: 1.1; margin-bottom: 20px; }
+    .hero p.lead { font-size: 20px; max-width: 640px; margin-bottom: 32px; }
+    .hero p.lead strong { color: var(--orange); }
+    .btn { display: inline-block; background: var(--orange); color: #2A140A; font-weight: 700; padding: 14px 26px; border-radius: 999px; text-decoration: none; }
+    .btn:hover { background: var(--amber); }
+
+    /* Sections */
+    section { padding: 72px 0; }
+    section h2 { font-size: 34px; margin-bottom: 12px; }
+    section .intro { max-width: 680px; margin-bottom: 36px; }
+    .grid { display: grid; gap: 20px; }
+    .grid-3 { grid-template-columns: repeat(3, 1fr); }
+    .grid-4 { grid-template-columns: repeat(4, 1fr); }
+    .grid-2 { grid-template-columns: repeat(2, 1fr); }
+    .card { background: var(--card); border: 1px solid #33241c; border-radius: 16px; padding: 24px; }
+    .card h3 { color: var(--amber); font-size: 18px; margin-bottom: 8px; }
+    .stat { color: var(--amber); font-size: 44px; font-weight: 700; line-height: 1.1; margin-bottom: 8px; }
+    .label { color: var(--orange); font-weight: 700; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 10px; }
+    .step-num { font-family: "Space Grotesk", sans-serif; color: var(--amber); font-size: 22px; font-weight: 700; margin-bottom: 8px; }
+    .alt { background: #1c1410; }
+
+    /* Revenue bar */
+    .bar { display: flex; height: 44px; border-radius: 10px; overflow: hidden; margin: 18px 0 14px; font-size: 13px; color: #2A140A; font-weight: 700; }
+    .bar div { display: flex; align-items: center; padding: 0 12px; }
+    .bar .cap { background: var(--orange); width: 20%; }
+    .bar .use { background: var(--peach); width: 80%; }
+
+    /* Team */
+    .avatar { width: 48px; height: 48px; border-radius: 50%; background: var(--card-2); border: 1px solid var(--orange); display: flex; align-items: center; justify-content: center; font-family: "Space Grotesk", sans-serif; color: var(--cream); font-size: 20px; margin-bottom: 12px; }
+    .team .card h3 { color: var(--cream); margin-bottom: 2px; }
+    .role { color: var(--orange); font-size: 13px; font-weight: 700; margin-bottom: 6px; }
+    .team .card p { font-size: 14px; }
+
+    footer { border-top: 1px solid #2f211a; padding: 32px 0 48px; font-size: 13px; color: var(--faint); }
+    footer strong { color: var(--muted); }
+
+    @media (max-width: 860px) {
+      .grid-3, .grid-4, .grid-2 { grid-template-columns: 1fr; }
+      nav ul { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="wrap">
+      <a class="logo" href="#top">Heat<span>Bridge</span></a>
+      <ul>
+        <li><a href="#problem">Problem</a></li>
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#model">Business model</a></li>
+        <li><a href="#team">Team</a></li>
+        <li><a href="#invest">Invest</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="hero" id="top">
+    <div class="wrap">
+      <p class="eyebrow">Energy infrastructure company · Greater Boston</p>
+      <h1>HeatBridge Infrastructure</h1>
+      <p class="lead">Turning <strong>data center heat</strong> into contracted revenue. We finance, own and operate the connection between data centers and nearby buildings that pay for heat.</p>
+      <a class="btn" href="#invest">See the investment</a>
+
+      <div class="grid grid-3" style="margin-top: 56px;">
+        <div class="card">
+          <h3>Contracted Revenue</h3>
+          <p>A capacity fee plus metered heat under a 15-year agreement.</p>
+        </div>
+        <div class="card">
+          <h3>Proven Concept</h3>
+          <p>Tallaght, Ireland has used data center heat since April 2023.</p>
+        </div>
+        <div class="card">
+          <h3>Staged Capital</h3>
+          <p>Construction money only after contracts are signed.</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section id="problem" class="alt">
+    <div class="wrap">
+      <p class="label">The problem</p>
+      <h2>Data centers throw their heat away</h2>
+      <p class="intro">Data centers use a growing share of US electricity, and much of that energy leaves the building as waste heat. Heat reuse is still rare in the US because nobody links data centers to the buildings that need heat.</p>
+      <div class="grid grid-2">
+        <div class="card">
+          <div class="stat">4.4%</div>
+          <p>of US electricity went to data centers in 2023, up from 1.9% in 2018.</p>
+        </div>
+        <div class="card">
+          <div class="stat">~40%</div>
+          <p>of their energy goes to cooling: heat that is mostly thrown away.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <p class="label">Our solution: heat-as-a-service</p>
+      <h2>How it works</h2>
+      <p class="intro">HeatBridge pays for, builds and runs everything between the data center and the hotel. Neither business has to become a heat utility.</p>
+      <div class="grid grid-3">
+        <div class="card">
+          <div class="step-num">01</div>
+          <h3>Collect the heat</h3>
+          <p>We capture heat from the data center's cooling system before it is released outdoors.</p>
+        </div>
+        <div class="card">
+          <div class="step-num">02</div>
+          <h3>Raise and move it</h3>
+          <p>An electric heat pump raises the temperature, and insulated pipes carry the heat to a nearby hotel.</p>
+        </div>
+        <div class="card">
+          <div class="step-num">03</div>
+          <h3>Deliver and meter</h3>
+          <p>The hotel uses the heat for guest hot water, and a heat meter records exactly what it receives.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="model" class="alt">
+    <div class="wrap">
+      <p class="label">Business model</p>
+      <h2>What the hotel pays us each year</h2>
+      <div class="grid grid-2">
+        <div class="card">
+          <div class="stat">$750K</div>
+          <div class="bar">
+            <div class="cap">$150K</div>
+            <div class="use">$600K metered heat</div>
+          </div>
+          <p><strong style="color: var(--cream);">Capacity fee:</strong> $150K a year, paid however much heat is used.<br />
+          <strong style="color: var(--cream);">Metered heat:</strong> 10,000 MWh × $60.<br />
+          <strong style="color: var(--cream);">Contract:</strong> 15-year heat purchase agreement.</p>
+        </div>
+        <div class="card">
+          <p class="label">Project One</p>
+          <div class="grid grid-2" style="gap: 16px;">
+            <div><div class="stat" style="font-size: 32px;">$1.7M</div><p>Cost: $900K loan, $800K equity</p></div>
+            <div><div class="stat" style="font-size: 32px;">13.3%</div><p>15-year equity IRR (pre-tax)</p></div>
+            <div><div class="stat" style="font-size: 32px;">1.82×</div><p>Loan coverage (DSCR)</p></div>
+            <div><div class="stat" style="font-size: 32px;">$233K</div><p>Yearly cash before debt</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="team" class="team">
+    <div class="wrap">
+      <p class="label">Who we are</p>
+      <h2>The team</h2>
+      <p class="intro">Every site we pursue must pass six tests: usable heat supply, paying demand, affordable connection, reliable service, financeable contracts and adequate return.</p>
+      <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));">
+        <div class="card"><div class="avatar">D</div><h3>Dom</h3><p class="role">CEO</p><p>Site selection and capital allocation</p></div>
+        <div class="card"><div class="avatar">T</div><h3>Tanisha</h3><p class="role">CTO</p><p>Heat recovery system and reliability</p></div>
+        <div class="card"><div class="avatar">B</div><h3>Bella</h3><p class="role">CCO</p><p>Market, customers and pricing</p></div>
+        <div class="card"><div class="avatar">A</div><h3>Andrew</h3><p class="role">CFO</p><p>Financial model and returns</p></div>
+        <div class="card"><div class="avatar">A</div><h3>Addie</h3><p class="role">CRSO</p><p>Risk and sustainability</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="invest" class="alt">
+    <div class="wrap">
+      <p class="label">The ask</p>
+      <h2>Two ways to invest</h2>
+      <p class="intro">Invest in stages. Development money now; construction only after contracts and a fixed price are in place.</p>
+      <div class="grid grid-2">
+        <div class="card">
+          <p class="label">Option A · Buy into HeatBridge</p>
+          <div class="stat">$400K for 20%</div>
+          <p>$1.6M pre-money valuation. Funds $100K of development at each site (Waltham and Somerville) and reserves $200K for our Project One equity. $100K buys 5% of the company.</p>
+        </div>
+        <div class="card">
+          <p class="label">Option B · Buy into Project One</p>
+          <div class="stat">$600K for 75%</div>
+          <p>Of project equity, at construction financing, only after contracts, site rights and budget are approved. $100K buys 12.5%, or about $13K a year in years 1 to 10, at a 13.3% pre-tax equity IRR.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <p><strong>HeatBridge Infrastructure</strong> · Turning data center heat into contracted revenue.</p>
+      <p>Dom (CEO) · Tanisha (CTO) · Bella (CCO) · Andrew (CFO) · Addie (CRSO) | FIN 399 Energy Finance</p>
+      <p>A class project. All financial terms are classroom assumptions, not signed terms or market quotes.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
