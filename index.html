@@ -92,6 +92,9 @@
     .tag { display: inline-block; background: #FFEFE2; color: var(--amber); font-weight: 700; font-size: 13px; padding: 6px 12px; border-radius: 999px; margin-top: 20px; }
     @media (max-width: 860px) { table { font-size: 13px; } }
 
+    .headshot { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 12px; margin-bottom: 14px; display: block; background: var(--card-2); }
+    .headshot.placeholder { display: flex; align-items: center; justify-content: center; font-family: "Space Grotesk", sans-serif; font-size: 40px; color: var(--amber); border: 1px solid #F0E0D2; }
+
     footer { border-top: 1px solid #F0E0D2; padding: 32px 0 48px; font-size: 13px; color: var(--faint); }
     footer strong { color: var(--muted); }
 
@@ -317,11 +320,11 @@
       <p class="label">Who we are</p>
       <h2>Executive team</h2>
       <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));">
-        <div class="card"><div class="avatar">DK</div><h3>Dominic Kaczor</h3><p class="role">CEO</p><p>Site selection, capital allocation and the decision to build</p></div>
-        <div class="card"><div class="avatar">TG</div><h3>Tanisha Gupta</h3><p class="role">CTO</p><p>Heat recovery system, asset ownership and reliability</p></div>
-        <div class="card"><div class="avatar">BB</div><h3>Bella Bourlon</h3><p class="role">CCO</p><p>Market, customers, competitors and pricing</p></div>
-        <div class="card"><div class="avatar">AM</div><h3>Andrew Murray</h3><p class="role">CFO</p><p>Financing, cash flow and loan coverage</p></div>
-        <div class="card"><div class="avatar">AB</div><h3>Addison Bilzor</h3><p class="role">CRSO</p><p>Risk, environmental impact and recommendation</p></div>
+        <div class="card"><div class="headshot placeholder">DK</div><h3>Dominic Kaczor</h3><p class="role">CEO</p><p>Site selection, capital allocation and the decision to build</p></div>
+        <div class="card"><img class="headshot" src="images/tanisha.jpg" alt="Tanisha Gupta, CTO" /><h3>Tanisha Gupta</h3><p class="role">CTO</p><p>Heat recovery system, asset ownership and reliability</p></div>
+        <div class="card"><img class="headshot" src="images/bella.jpg" alt="Bella Bourlon, CCO" /><h3>Bella Bourlon</h3><p class="role">CCO</p><p>Market, customers, competitors and pricing</p></div>
+        <div class="card"><img class="headshot" src="images/andrew.jpg" alt="Andrew Murray, CFO" /><h3>Andrew Murray</h3><p class="role">CFO</p><p>Financing, cash flow and loan coverage</p></div>
+        <div class="card"><img class="headshot" src="images/addie.jpg" alt="Addison Bilzor, CRSO" /><h3>Addison Bilzor</h3><p class="role">CRSO</p><p>Risk, environmental impact and recommendation</p></div>
       </div>
     </div>
   </section>
