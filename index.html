@@ -74,6 +74,7 @@
 
     /* Team */
     .avatar { width: 48px; height: 48px; border-radius: 50%; background: var(--card-2); border: 1px solid var(--orange); display: flex; align-items: center; justify-content: center; font-family: "Space Grotesk", sans-serif; color: var(--cream); font-size: 20px; margin-bottom: 12px; }
+    .team .card { text-align: center; }
     .team .card h3 { color: var(--cream); margin-bottom: 2px; }
     .role { color: var(--orange); font-size: 13px; font-weight: 700; margin-bottom: 6px; }
     .team .card p { font-size: 14px; }
@@ -92,7 +93,7 @@
     .tag { display: inline-block; background: #FFEFE2; color: var(--amber); font-weight: 700; font-size: 13px; padding: 6px 12px; border-radius: 999px; margin-top: 20px; }
     @media (max-width: 860px) { table { font-size: 13px; } }
 
-    .headshot { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 12px; margin-bottom: 14px; display: block; background: var(--card-2); }
+    .headshot { width: 140px; height: 140px; object-fit: cover; border-radius: 50%; margin: 0 auto 16px; display: block; background: var(--card-2); border: 3px solid #fff; box-shadow: 0 0 0 2px var(--orange); }
     .headshot.placeholder { display: flex; align-items: center; justify-content: center; font-family: "Space Grotesk", sans-serif; font-size: 40px; color: var(--amber); border: 1px solid #F0E0D2; }
 
     footer { border-top: 1px solid #F0E0D2; padding: 32px 0 48px; font-size: 13px; color: var(--faint); }
@@ -320,7 +321,7 @@
       <p class="label">Who we are</p>
       <h2>Executive team</h2>
       <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));">
-        <div class="card"><div class="headshot placeholder">DK</div><h3>Dominic Kaczor</h3><p class="role">CEO</p><p>Site selection, capital allocation and the decision to build</p></div>
+        <div class="card"><img class="headshot" src="images/dom.jpg" alt="Dominic Kaczor, CEO" /><h3>Dominic Kaczor</h3><p class="role">CEO</p><p>Site selection, capital allocation and the decision to build</p></div>
         <div class="card"><img class="headshot" src="images/tanisha.jpg" alt="Tanisha Gupta, CTO" /><h3>Tanisha Gupta</h3><p class="role">CTO</p><p>Heat recovery system, asset ownership and reliability</p></div>
         <div class="card"><img class="headshot" src="images/bella.jpg" alt="Bella Bourlon, CCO" /><h3>Bella Bourlon</h3><p class="role">CCO</p><p>Market, customers, competitors and pricing</p></div>
         <div class="card"><img class="headshot" src="images/andrew.jpg" alt="Andrew Murray, CFO" /><h3>Andrew Murray</h3><p class="role">CFO</p><p>Financing, cash flow and loan coverage</p></div>
